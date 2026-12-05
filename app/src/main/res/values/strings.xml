@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Wahib Profile</string>
+    <string name="portfolio_subtitle">Wahib Computer Profile 2026</string>
+    <string name="action_back">Back</string>
+    <string name="action_home">Home</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_share_portfolio">Share Portfolio</string>
+    <string name="action_open_in_browser">Open in Browser</string>
+    <string name="action_more_options">More options</string>
+    <string name="loading_portfolio">Loading Wahib Computer Profile…</string>
+    <string name="error_loading_title">Unable to load portfolio page</string>
+    <string name="error_loading_hint">Check your internet connection and try again, or open the page in your browser.</string>
+</resources>

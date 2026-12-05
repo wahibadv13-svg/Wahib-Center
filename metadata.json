@@ -1,0 +1,6 @@
+{
+  "name": "Wahib Profile",
+  "description": "Native Android app showcasing Wahib's live Computer Profile 2026 portfolio website (alucarderor-cpu.github.io/Wahib-computer-profile-2026/) with full-bleed web experience and native navigation controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
